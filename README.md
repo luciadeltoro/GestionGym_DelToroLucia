@@ -1,31 +1,31 @@
-# Gestión de Gimnasio 24h
+# Gymforthemoment
 
-Aplicación de escritorio para la gestión integral de un gimnasio 24 horas. Permite la administración de clientes, aparatos, reservas y pagos de mensualidades, diseñada para optimizar el control de ocupación y la gestión financiera.
+Aplicación de escritorio en Python para la gestión integral de un gimnasio 24 horas. Permite la administración de clientes, aparatos, reservas y pagos de mensualidades, diseñada para optimizar el control de ocupación y la gestión financiera.
 
-## 📋 Requisitos Funcionales
+## Requisitos funcionales
 
 El sistema cumple con los siguientes requisitos funcionales establecidos:
 
-### 1. Gestión de Reservas y Ocupación
+### Gestión de reservas y ocupación
 - **Horario 24h**: El sistema permite realizar reservas las 24 horas del día.
-- **Gestión de Aparatos**: Control individualizado de cada aparato, permitiendo distinguir entre múltiples unidades del mismo tipo.
-- **Sesiones de 30 min**: Las reservas se estipulan en bloques fijos de 30 minutos.
-- **Control de Disponibilidad**: Validación automática para evitar solapamientos de reservas en el mismo aparato.
-- **Listado de Ocupación**: Generación de informes diarios detallando horas ocupadas, aparato y cliente.
+- **Gestión de aparatos**: Control individualizado de cada aparato, permitiendo distinguir entre múltiples unidades del mismo tipo.
+- **Sesiones de 30 minutos**: Las reservas se estipulan en bloques fijos de 30 minutos.
+- **Control de disponibilidad**: Validación automática para evitar solapamientos de reservas en el mismo aparato.
+- **Listado de ocupación**: Generación de informes diarios detallando horas ocupadas, aparato y cliente.
 
-### 2. Gestión de Clientes
-- **Registro de Usuarios**: Alta, baja y modificación de datos de clientes.
-- **Validaciones**: Control de unicidad para DNI, Email y Teléfono.
+### Gestión de clientes
+- **Registro de usuarios**: Alta, baja y modificación de datos de clientes.
+- **Validaciones**: Control de validez para DNI, email y teléfono.
 
-### 3. Gestión Financiera
-- **Mensualidad Fija**: Sistema configurado para una cuota mensual estandarizada.
-- **Generación de Recibos**: Creación automática masiva de recibos para el mes en curso.
-- **Control de Pagos**: Registro de pagos realizados y visualización del historial completo (pagados y pendientes).
-- **Gestión de Morosos**: Listado específico de clientes con pagos pendientes acumulados.
+### Gestión financiera
+- **Mensualidad fija**: Sistema configurado para una cuota mensual estandarizada.
+- **Generación de recibos**: Creación automática masiva de recibos para el mes en curso.
+- **Control de pagos**: Registro de pagos realizados y visualización del historial completo (pagados y pendientes).
+- **Gestión de morosos**: Listado específico de clientes con pagos pendientes acumulados.
 
 ---
 
-## 🔄 Diagrama de Casos de Uso
+## Diagrama de Casos de Uso
 
 ```mermaid
 usecaseDiagram
@@ -68,9 +68,9 @@ usecaseDiagram
 
 ---
 
-## 🗂 Diagrama E-R y Modelo Relacional
+## Diagrama E-R y modelo relacional
 
-### Modelo Relacional Normalizado
+### Modelo relacional normalizado
 
 El esquema de base de datos se encuentra normalizado para asegurar la integridad de los datos.
 
@@ -88,7 +88,7 @@ El esquema de base de datos se encuentra normalizado para asegurar la integridad
     *   *FK*: id_cliente -> Cliente(id_cliente)
     *   *Constraint*: Unico (id_cliente, mes, anio)
 
-### Diagrama Entidad-Relación (Mermaid)
+### Diagrama Entidad-Relación
 
 ```mermaid
 erDiagram
@@ -135,9 +135,9 @@ erDiagram
     }
 ```
 
-## 🛠 Tecnologías Utilizadas
+## Tecnologías utilizadas
 
 - **Lenguaje**: Python 3
-- **Interfaz Gráfica**: Tkinter (con estilos personalizados)
-- **Base de Datos**: SQLite 3
+- **Interfaz gráfica**: Tkinter (con estilos personalizados)
+- **Base de datos**: SQLite 3
 - **Arquitectura**: MVC (Modelo-Vista-Controlador)
