@@ -28,30 +28,30 @@ El sistema cumple con los siguientes requisitos funcionales establecidos:
 ## Diagrama de Casos de Uso
 
 ```mermaid
-usecaseDiagram
-    actor "Administrador" as Admin
+graph LR
+    Admin((Administrador))
 
-    package "Gestión de Clientes" {
-        usecase "Registrar Cliente" as UC1
-        usecase "Actualizar Cliente" as UC2
-        usecase "Dar de Baja Cliente" as UC3
-    }
+    subgraph "Gestión de Clientes"
+        UC1(Registrar Cliente)
+        UC2(Actualizar Cliente)
+        UC3(Dar de Baja Cliente)
+    end
 
-    package "Gestión de Recursos" {
-        usecase "Registrar Aparato" as UC4
-        usecase "Consultar Ocupación" as UC5
-    }
+    subgraph "Gestión de Recursos"
+        UC4(Registrar Aparato)
+        UC5(Consultar Ocupación)
+    end
 
-    package "Reservas" {
-        usecase "Realizar Reserva" as UC6
-        usecase "Verificar Disponibilidad" as UC7
-    }
+    subgraph "Reservas"
+        UC6(Realizar Reserva)
+        UC7(Verificar Disponibilidad)
+    end
 
-    package "Pagos" {
-        usecase "Generar Recibos Mensuales" as UC8
-        usecase "Registrar Pago" as UC9
-        usecase "Consultar Morosos" as UC10
-    }
+    subgraph "Pagos"
+        UC8(Generar Recibos Mensuales)
+        UC9(Registrar Pago)
+        UC10(Consultar Morosos)
+    end
 
     Admin --> UC1
     Admin --> UC2
@@ -63,7 +63,7 @@ usecaseDiagram
     Admin --> UC9
     Admin --> UC10
 
-    UC6 ..> UC7 : <<include>>
+    UC6 -.->|include| UC7
 ```
 
 ---
